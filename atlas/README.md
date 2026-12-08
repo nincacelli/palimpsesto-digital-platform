@@ -20,7 +20,7 @@ provide authentication or prevent direct access, download or link sharing.
 
 The published app preserves every script, dataset, diagram and logo from the
 archived `Palimpsesto_v33.html`. The web copy changes only the description,
-application-name metadata and robots directive. The archived original and
+application-name metadata, robots directive and footer registration notice. The archived original and
 published-copy SHA-256 values are recorded in `v0.33/release.json`.
 
 Maturity admits 13 publications / 14 applications with at least one supported
