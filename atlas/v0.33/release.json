@@ -6,15 +6,16 @@
   "entry": "./index.html",
   "archived_original_file": "Palimpsesto_v33.html",
   "archived_original_sha256": "60a467113af4cfe09dc4ffb7fbb8c1c7e949b3a5274f82ade04765eccdf924f4",
-  "web_file_sha256": "eb5320e69eca347ca9fd11e1fc12e1954b52e08672729175b5fecc3dd57ac203",
-  "web_bytes": 14360979,
+  "web_file_sha256": "3f6164a84b5a48753608e97100bdf43ded100fc5cc107d9dadff79dee4c5f1ff",
+  "web_bytes": 14360973,
   "web_changes": [
     "Robots noindex metadata",
     "Research-prototype description",
     "Application-name metadata",
-    "INPI software registration and author attribution in footer"
+    "INPI software registration and author attribution in footer",
+    "Copyright holder corrected to Nina Monticelli in the interface, internal notice and export templates"
   ],
-  "data_and_scripts_unchanged": true,
+  "data_and_scripts_unchanged": false,
   "maturity_active": {
     "publications": 13,
     "applications": 14,
@@ -26,6 +27,7 @@
   },
   "automation": "Automatic selection and classification rules over curated structured evidence. Article retrieval, PDF parsing and automatic evidence extraction are not implemented.",
   "search_visibility": "noindex; public link access remains available",
-  "copyright": "© 2026 Nina Arquitetura. All rights reserved.",
-  "third_party_licences": "Underlying publications and datasets retain their respective licences and attribution requirements."
+  "copyright": "© 2026 Nina Monticelli. All rights reserved.",
+  "third_party_licences": "Underlying publications and datasets retain their respective licences and attribution requirements.",
+  "research_data_and_assessment_logic_unchanged": true
 }

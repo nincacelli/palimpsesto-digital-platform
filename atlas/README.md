@@ -18,10 +18,12 @@ provide authentication or prevent direct access, download or link sharing.
 
 ## Version and evidence
 
-The published app preserves every script, dataset, diagram and logo from the
-archived `Palimpsesto_v33.html`. The web copy changes only the description,
-application-name metadata, robots directive and footer registration notice. The archived original and
-published-copy SHA-256 values are recorded in `v0.33/release.json`.
+The published app preserves the research data, assessment logic, diagrams
+and logos of the archived `Palimpsesto_v33.html`. The web copy updates
+the description, application name, robots directive, INPI registration
+notice and copyright attribution in the interface, metadata and exports.
+The SHA-256 values for the original and the web copy are in
+`v0.33/release.json`.
 
 Maturity admits 13 publications / 14 applications with at least one supported
 function level and accepted analytical source-access/review statuses.
@@ -39,9 +41,11 @@ The complete archival audit ZIP is preserved separately from this deployment.
 
 ## Attribution
 
-© 2026 Nina Arquitetura. All rights reserved.
+© 2026 Nina Monticelli. All rights reserved.
 
 This notice applies to the original interface, branding and authored material.
+For the permissions that apply to the research supplement, see the
+[Palimpsesto Digital Lab Atlas v0.33 record on Zenodo](https://doi.org/10.5281/zenodo.25265090).
 Third-party publications and datasets retain their respective licences and
 attribution requirements. Source URLs and provenance remain in the app.
 UNESCO DataHub WHC001 is attributed to UNESCO under CC BY-SA 4.0; WHC
