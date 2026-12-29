@@ -39,6 +39,20 @@ The app is self-contained. Local assessment drafts use browser storage and
 are specific to that browser and origin; hosting does not synchronize them.
 The complete archival audit ZIP is preserved separately from this deployment.
 
+## Web downloads
+
+The v0.33 web interface offers JPG and PDF files for charts, the current
+map with its legend, the dashboard overview and maturity diagrams. To
+download a comparison workbook, select two to four applications in
+Maturity and open the comparison. The Data sheet contains eight function
+rows with the selected cases and their levels. NI indicates insufficient
+evidence. P indicates a pending full-text review.
+
+The interface has no download controls for the underlying collections,
+evidence, assessment history or local drafts. The HTML still includes
+the public research records. This interface change leaves prior releases
+and the Zenodo deposit intact.
+
 ## Attribution
 
 © 2026 Nina Monticelli. All rights reserved.

@@ -6,14 +6,15 @@
   "entry": "./index.html",
   "archived_original_file": "Palimpsesto_v33.html",
   "archived_original_sha256": "60a467113af4cfe09dc4ffb7fbb8c1c7e949b3a5274f82ade04765eccdf924f4",
-  "web_file_sha256": "3f6164a84b5a48753608e97100bdf43ded100fc5cc107d9dadff79dee4c5f1ff",
-  "web_bytes": 14360973,
+  "web_file_sha256": "670906043d513480ff79a1b42778de38537179f29aae037475fe141887e8d7b3",
+  "web_bytes": 14328281,
   "web_changes": [
     "Robots noindex metadata",
     "Research-prototype description",
     "Application-name metadata",
     "INPI software registration and author attribution in footer",
-    "Copyright holder corrected to Nina Monticelli in the interface, internal notice and export templates"
+    "Copyright holder corrected to Nina Monticelli in the interface, internal notice and export templates",
+    "Limit downloads to visual JPG and PDF files and one F1–F8 comparison workbook for two to four selected applications. Keep full evidence available for on-screen review."
   ],
   "data_and_scripts_unchanged": false,
   "maturity_active": {
