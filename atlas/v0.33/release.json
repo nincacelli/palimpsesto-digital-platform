@@ -2,33 +2,32 @@
   "product": "Palimpsesto Digital Lab — Heritage Knowledge Observatory",
   "version": "0.33",
   "release_date": "2026-11-21",
-  "status": "Research prototype",
+  "public_edition_date": "2026-12-29",
+  "status": "Public edition of the research prototype",
   "entry": "./index.html",
-  "archived_original_file": "Palimpsesto_v33.html",
-  "archived_original_sha256": "60a467113af4cfe09dc4ffb7fbb8c1c7e949b3a5274f82ade04765eccdf924f4",
-  "web_file_sha256": "670906043d513480ff79a1b42778de38537179f29aae037475fe141887e8d7b3",
-  "web_bytes": 14328281,
-  "web_changes": [
-    "Robots noindex metadata",
-    "Research-prototype description",
-    "Application-name metadata",
-    "INPI software registration and author attribution in footer",
-    "Copyright holder corrected to Nina Monticelli in the interface, internal notice and export templates",
-    "Limit downloads to visual JPG and PDF files and one F1–F8 comparison workbook for two to four selected applications. Keep full evidence available for on-screen review."
-  ],
-  "data_and_scripts_unchanged": false,
+  "web_file_sha256": "a775c78cb18e000e507e927a5fc825f38bd47f94080986922faf03d916daa927",
+  "web_bytes": 4590472,
+  "diagram_sha256": "ff9dc938dd6e684a5b99d9fa604e8215d44748102bfffc646ed606629ca9840e",
+  "doi": "10.5281/zenodo.25265090",
+  "version_scope": "Reference profiles preserve the Atlas assessments of 21 November 2026. The six-case reassessment in the supplement is a separate analysis.",
+  "bibliography": {
+    "publication_candidates": 1156,
+    "public_study_records": 62,
+    "aggregate_only": 1094
+  },
   "maturity_active": {
     "publications": 13,
     "applications": 14,
-    "supported_function_profiles": 65
+    "supported_function_profiles": 65,
+    "NI": 47
   },
-  "maturity_archive": {
-    "publications": 14,
-    "applications": 15
-  },
-  "automation": "Automatic selection and classification rules over curated structured evidence. Article retrieval, PDF parsing and automatic evidence extraction are not implemented.",
+  "automation": "Researcher-coded evidence is assessed before publication. The public site displays precomputed levels and supports manual comparison in a temporary reader workspace.",
+  "downloads": [
+    "JPG",
+    "PDF",
+    "XLSX for two to four selected reference profiles"
+  ],
   "search_visibility": "noindex; public link access remains available",
-  "copyright": "© 2026 Nina Monticelli. All rights reserved.",
-  "third_party_licences": "Underlying publications and datasets retain their respective licences and attribution requirements.",
-  "research_data_and_assessment_logic_unchanged": true
+  "copyright": "© 2026 Nina Monticelli. See the Zenodo record for terms by material.",
+  "third_party_licences": "Underlying publications and datasets retain their respective licences and attribution requirements."
 }
