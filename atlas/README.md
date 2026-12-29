@@ -3,8 +3,8 @@
 **Heritage Knowledge Observatory · Research prototype v0.33**
 
 This directory publishes the source-linked research observatory developed by
-Nina Monticelli / Nina Arquitetura. It is distinct from the earlier CHEDAR
-concept prototype at the repository root.
+Nina Monticelli. The repository root hosts the earlier Palimpsesto Digital Lab
+concept prototype.
 
 ## Entry points
 
@@ -70,6 +70,6 @@ UNESCO subcategories.
 ## Hosting
 
 The existing repository Pages workflow deploys static content from `main`.
-The root CHEDAR prototype, its mobile page and its entry point are preserved.
+The Palimpsesto Digital Lab concept prototype, its mobile page and its entry point are preserved.
 Use separate version directories for future Atlas releases and update only
 the Atlas entry point after a release has been verified.

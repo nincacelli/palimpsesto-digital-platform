@@ -10,7 +10,7 @@ The platform is not intended to become a heavy-file repository. Instead, it work
 
 ## Prototype scope
 
-This repository contains a conceptual frontend MVP developed for the **CHEDAR Challenge, Digital Ecosystems for Heritage 4.0**.
+The main site presents an interactive concept prototype of **Palimpsesto Digital Lab**.
 
 The current prototype uses simulated data and demonstrates the platform experience, including:
 
@@ -51,7 +51,7 @@ Future development may include:
 
 ## Disclaimer
 
-This prototype was developed as a concept proposal for the CHEDAR Challenge. Visuals, people, assets and interface data are illustrative and may include AI-generated and graphic design resources. Depicted people are fictional and do not represent real individuals.
+This prototype illustrates the proposed platform. Visuals, people, assets and interface data are illustrative and may include AI-generated and graphic design resources. Depicted people are fictional and do not represent real individuals.
 
 ## Author
 
