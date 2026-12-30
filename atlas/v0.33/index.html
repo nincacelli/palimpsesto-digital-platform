@@ -3426,24 +3426,44 @@ function saveBytes(result){const blob=new Blob([result.bytes],{type:mime}),url=U
 
 ;(function(){
 const advice={"F1_M1":{"pt":["Levantamento isolado","Se os dados ficaram isolados, que registro da entrega comprova a ruptura entre o levantamento e a documentação do bem?"],"en":["Isolated survey","If the survey data remained separate, which handover record shows where the link to the heritage record broke down?"]},"F1_M2":{"pt":["Plano de levantamento","Que áreas o plano inclui, para qual uso e com que precisão? Como a equipe deve nomear os arquivos e quem responde por cada etapa?"],"en":["Survey plan","Which areas does the plan cover, for what purpose and to what accuracy? How should the team name files and who is responsible for each stage?"]},"F1_M3":{"pt":["Controle da captura","Que código liga cada captura à sua origem e ao bem levantado? Quais verificações de qualidade as equipes envolvidas aceitaram?"],"en":["Capture quality checks","Which identifier links each capture to its source and the asset surveyed? Which quality checks did the teams involved accept?"]},"F1_M4":{"pt":["Uso do levantamento","Qual medida ou imagem do levantamento orientou o diagnóstico ou a decisão de conservação? Onde a equipe registrou esse uso?"],"en":["Use of survey evidence","Which survey measurement or image informed the diagnosis or conservation decision? Where did the team record its use?"]},"F1_M5":{"pt":["Levantamentos sucessivos","Quais duas campanhas datadas permitem reconhecer a mudança no mesmo elemento? Quem guardou os registros e que atualização ou decisão decorreu da comparação?"],"en":["Repeat surveys","Which two dated surveys reveal a change in the same element? Who kept the records and what update or decision followed the comparison?"]},"F2_M1":{"pt":["Geometria isolada","Se a geometria processada ficou isolada, que registro de entrega comprova a falta de vínculo com o trabalho da equipe que a recebeu?"],"en":["Isolated geometry","If the processed geometry remained separate, which handover record confirms that it had no link to the receiving team’s workflow?"]},"F2_M2":{"pt":["Plano de processamento","Quem processa a nuvem de pontos, em que etapas e formatos? Que tolerância a equipe definiu para aceitar a geometria resultante?"],"en":["Processing plan","Who processes the point cloud, in which stages and file formats? What tolerance did the team set for accepting the resulting geometry?"]},"F2_M3":{"pt":["Da nuvem à geometria","Que código liga o objeto ao recorte da nuvem original? Quais pontos a equipe selecionou, o que simplificou e como conferiu o desvio?"],"en":["From cloud to geometry","Which identifier links the object to the original point cloud segment? Which points did the team select, what did it simplify and how did it check deviation?"]},"F2_M4":{"pt":["Geometria e diagnóstico","Em que data e com base em qual corte ou medição da geometria processada duas especialidades chegaram a um diagnóstico ou decisão de conservação?"],"en":["Geometry and diagnosis","Which section or measurement from the processed geometry informed a joint diagnosis or conservation decision? Which disciplines took part and when?"]},"F2_M5":{"pt":["Reprocessamento","Que novo levantamento ou intervenção motivou o reprocessamento? Quais versões a equipe comparou e como respondeu às diferenças?"],"en":["Reprocessing","Which new survey or intervention prompted reprocessing? Which versions did the team compare and how did it respond to the differences?"]},"F3_M1":{"pt":["Localização sem controle","Se as coordenadas ficaram fora do controle espacial do projeto, que registro mostra quais dados de localização foram excluídos desse processo?"],"en":["Uncontrolled location data","If coordinates fell outside the project’s spatial reference checks, which record identifies the location data left out of that process?"]},"F3_M2":{"pt":["Referência espacial","Qual sistema de referência de coordenadas foi definido? Quem responde pela transformação das coordenadas locais e por qual método?"],"en":["Spatial reference","Which coordinate reference system was specified? Who is responsible for transforming local coordinates and which method is required?"]},"F3_M3":{"pt":["Verificação espacial","Que pontos de controle a equipe usou para conferir a transformação entre as bases? Quais desvios ou incertezas registrou?"],"en":["Spatial checks","Which control points did the team use to check the transformation across datasets? What residuals or uncertainties did it record?"]},"F3_M4":{"pt":["Decisão com base espacial","Que localização verificada orientou uma decisão de conservação, risco ou gestão? Quem decidiu e onde registrou a relação com essa referência?"],"en":["Spatial evidence in use","Which verified location informed a conservation, risk or management decision? Who decided and where is the link to the spatial reference recorded?"]},"F3_M5":{"pt":["Continuidade espacial","Entre duas versões datadas, quem voltou a conferir as referências espaciais e onde registrou os pontos mantidos ou corrigidos?"],"en":["Spatial continuity","Across two dated versions, who rechecked the spatial references and where did they record which points were retained or corrected?"]},"F4_M1":{"pt":["Objetos isolados","Se um objeto ficou restrito à geometria, que verificação do modelo demonstrou a ausência de vínculos com fontes ou usos previstos?"],"en":["Isolated model objects","If an object served only as geometry, which model check confirmed the absence of links to sources or intended uses?"]},"F4_M2":{"pt":["Requisitos do modelo","Para que o modelo será usado? Que dados e convenções esse uso exige para cada tipo de elemento e quem responde pelo modelo?"],"en":["Model requirements","What purpose will the model serve? Which data and conventions does that purpose require for each element type and who owns the model?"]},"F4_M3":{"pt":["Fontes e interpretação","Como as propriedades de um objeto vinculam a observação à fonte e distinguem o que foi medido, interpretado ou ficou incerto? Quem validou essa convenção?"],"en":["Sources and interpretation","How do object properties link an observation to its source and distinguish measurement, interpretation and uncertainty? Who validated that convention?"]},"F4_M4":{"pt":["Modelo e intervenção","Qual informação de um objeto do modelo orientou a escolha entre alternativas de intervenção? Onde ficou registrada a justificativa?"],"en":["Intervention planning","Which information from a model object guided the choice between intervention options? Where did the team record its reasoning?"]},"F4_M5":{"pt":["Histórico do objeto","Após cada vistoria ou intervenção, quem autorizou e manteve as versões do objeto? Quais registros datados mostram as mudanças?"],"en":["Object history","After each inspection or intervention, who authorised and maintained the object versions? Which dated records show what changed?"]},"F5_M1":{"pt":["Falha de intercâmbio","Se a troca falhou, qual teste ou registro mostrou a perda do vínculo entre o mesmo elemento em dois arquivos ou programas?"],"en":["Exchange failure","If an exchange failed, which test or record showed that the link to the same element was lost between two files or tools?"]},"F5_M2":{"pt":["Regras de intercâmbio","Que tarefa exige a troca de dados? Quais propriedades e identificadores devem ser entregues, em que formato e por quem?"],"en":["Exchange requirements","Which task requires the exchange? Which properties and identifiers must be delivered, in what format and by whom?"]},"F5_M3":{"pt":["Teste de transferência","Ao comparar o mesmo objeto no programa de origem e no de destino, quais propriedades, significados e vínculos com fontes foram preservados ou perdidos?"],"en":["Transfer test","For the same object in the sending and receiving tools, which properties, meanings and links to sources survived the transfer and which were lost?"]},"F5_M4":{"pt":["Coordenação entre equipes","Que pendência duas equipes resolveram com os dados integrados? Qual identificador liga o objeto à decisão e à equipe que recebeu a solução?"],"en":["Team coordination","Which issue did two teams resolve using the integrated data? Which identifier links the object to the decision and the team that received it?"]},"F5_M5":{"pt":["Continuidade da troca","Após a mudança de equipe ou programa, que teste em versões sucessivas demonstrou que os identificadores e vínculos ainda permitiam reutilizar os dados?"],"en":["Exchange continuity","After a change of team or software, which test across versions showed that identifiers and links still allowed the data to be reused?"]},"F6_M1":{"pt":["Mapa isolado","Se o mapa foi entregue como produto isolado, qual registro confirma que ficou fora do processo de análise e decisão territorial?"],"en":["Standalone map","If the map was a standalone output, which record confirms that it played no part in spatial analysis or decisions?"]},"F6_M2":{"pt":["Plano de análise territorial","Que risco a análise em SIG pretende investigar, em que escala, com quais camadas e fontes? Quem responde pela análise?"],"en":["Spatial analysis plan","Which risk will the GIS analysis examine, at what scale and with which layers and sources? Who is responsible for the analysis?"]},"F6_M3":{"pt":["Vínculo entre HBIM e SIG","Que identificador liga o elemento HBIM à feição no SIG? Quem conferiu essa correspondência, as fontes e os sistemas de coordenadas?"],"en":["HBIM and GIS link","Which identifier links the HBIM element to its GIS feature? Who checked the match, the sources and the coordinate reference systems?"]},"F6_M4":{"pt":["Decisão territorial","Como a análise das camadas, na escala escolhida, orientou uma medida de proteção ou redução de risco? Quem tomou a decisão?"],"en":["Spatial decision","How did the analysis of layers at the chosen scale inform a protection or risk reduction measure? Who made the decision?"]},"F6_M5":{"pt":["Atualização territorial","Quem mantém a camada de risco e quais decisões de conservação usaram as informações de duas atualizações datadas?"],"en":["Spatial updates","Who maintains the risk layer and which conservation decisions drew on two dated updates?"]},"F7_M1":{"pt":["Acesso sem diálogo","Se a entrega se limitou à consulta, qual verificação confirmou que o público não podia acessar a interpretação nem enviar comentários?"],"en":["One-way access","If the audience could only view the material, which check confirmed that users could neither access interpretation nor send feedback?"]},"F7_M2":{"pt":["Plano de acesso","O que cada público precisa consultar ou comunicar? Quem define as permissões e como a equipe pretende verificar a facilidade de uso?"],"en":["Access plan","What does each audience need to find or communicate? Who sets permissions and how will the team check ease of use?"]},"F7_M3":{"pt":["Consulta e revisão","Em uma vista compartilhada, como o usuário chega à fonte e à interpretação do elemento? Quem tem permissão para propor e revisar alterações?"],"en":["Access and review","In a shared view, how does a user reach the source and interpretation of an element? Who has permission to propose and review changes?"]},"F7_M4":{"pt":["Uso por terceiros","Que informação uma pessoa ou instituição recuperou e usou? Onde se registraram a função do usuário e a ação ou decisão resultante?"],"en":["Use by others","What information did a person or institution retrieve and use? Where were the user’s role and the resulting action or decision recorded?"]},"F7_M5":{"pt":["Histórico de participação","Quais registros datados de acesso, comentários e mudanças de permissão mostram como a equipe respondeu ao público ao longo do tempo?"],"en":["Participation history","Which dated records of access, feedback and permission changes show how the team responded to users over time?"]},"F8_M1":{"pt":["Arquivo sem continuidade","Se a documentação ficou apenas arquivada, que registro comprova a interrupção da entrega à instituição responsável ou das atualizações?"],"en":["Archive without follow-up","If the records were only archived, what evidence confirms that institutional handover or subsequent updates broke down?"]},"F8_M2":{"pt":["Plano de gestão","Que evento exige atualização do registro? Quem o guarda, quem pode alterá-lo e por quanto tempo o plano aprovado prevê sua conservação?"],"en":["Stewardship plan","What triggers a record update? Who keeps the record, who may amend it and how long must it be retained under the approved plan?"]},"F8_M3":{"pt":["Histórico de vistorias","Que código liga as vistorias ao mesmo elemento? Como recuperar a versão anterior, a fonte de cada observação e a identificação de quem a validou?"],"en":["Inspection history","Which identifier links inspections to the same element? How can a reader retrieve the previous version, the source of each observation and its validator?"]},"F8_M4":{"pt":["Vistoria e ação","Em uma vistoria real, que registro anterior orientou a decisão? Que ação foi executada e como ela voltou ao cadastro do bem?"],"en":["Inspection and action","During an actual inspection, which earlier record informed the decision? What action was taken and how was it entered in the asset record?"]},"F8_M5":{"pt":["Continuidade da gestão","Após a troca de responsáveis, quais registros permitem reconstituir duas sequências de observação, validação, decisão, ação e atualização?"],"en":["Continuity of care","After a change of custodian, which records allow a reader to trace two cycles of observation, validation, decision, action and update?"]}};
-// Synchronous, local-only export. PDF pages use the Atlas' native raster writer.
-function amrReport(result,title,wheel,advice,lang,kind){
-  const pt=lang==='pt', t=(a,b)=>pt?a:b, jpg=kind==='jpg', rows=result.functions;
-  const ink='#102d40', teal='#006d72', quiet='#415e6f', rule='#c8d7dc', pale='#eff5f6';
-  const hue={supported:'#c74a11',partial:'#8e5904',mention:'#007781',missing:'#607482'};
-  const names=t(['Captura 3D','Processamento e geometrização','Georreferenciamento','Modelagem HBIM','Integração e compatibilidade','Análise territorial em SIG','Divulgação, visualização e acesso','Gestão continuada'],
+// Only exported researcher files use the reference chart. The on-screen canvas stays independent.
+function publicWheel(data,locale){
+  const profile=data.functions.map(({code,level})=>({function_id:code,level}));
+  const svg=wheel({case_name:'M-HBIM',profile},{white:true,interactive:false,active:''});
+  if(locale!=='pt')return svg;
+  const ptLabels={F1:['CAPTURA','3D'],F2:['PROCESSAMENTO','DA NUVEM'],F3:['GEORREFERENCIAMENTO'],
+    F4:['MODELAGEM','HBIM'],F5:['INTEGRAÇÃO E','COMPATIBILIDADE'],F6:['ANÁLISE TERRITORIAL','EM SIG'],
+    F7:['DIVULGAÇÃO','E ACESSO'],F8:['GESTÃO','CONTINUADA']};
+  const map=new Map([['INTEROPERABILITY','INTEROPERABILIDADE'],['M1 outside / M5 inside','M1 no anel externo / M5 no interno'],
+    ['NI = insufficient reported evidence','NI = evidência insuficiente no texto']]);
+  Object.entries(ptLabels).forEach(([f,words])=>words.forEach((word,i)=>map.set(esc(short[f][i]),word)));
+  return svg.replace(/<text\b([^>]*)>([^<]*)<\/text>/g,(full,attrs,word)=>{
+    if(!map.has(word))return full;
+    const label=map.get(word);
+    if(label.length>17&&label.length<=21)attrs=attrs.replace('font-size="11"','font-size="9.3"');
+    return '<text'+attrs+'>'+esc(label)+'</text>';
+  });
+}
+
+// Render the same Maturity Levels SVG and common Atlas stationery entirely on this device.
+async function amrReport(result,title,advice,lang,kind){
+  const pt=lang==='pt',t=(a,b)=>pt?a:b,jpg=kind==='jpg',rows=result.functions;
+  const ink='#173a4c',teal='#20657a',quiet='#4e6979',pale='#edf3f5',line='#d2dfe3';
+  const names=t(['Captura 3D','Processamento e geometrização da nuvem','Georreferenciamento','Modelagem HBIM','Integração e compatibilidade','Análise territorial em SIG','Divulgação, visualização e acesso','Gestão continuada'],
     ['3D capture','Point-cloud processing and geometrisation','Georeferencing','HBIM modelling','Integration and compatibility','GIS-based territorial analysis','Dissemination, visualisation and access','Continuous management']);
   const labels={supported:t('Nível sugerido','Suggested level'),partial:t('Indícios parciais','Partial signals'),mention:t('Menção','Mention'),missing:t('Sem trecho','No passage')};
-  const W=1350,H=1960,L=30,R=W-L, canvases=[];
+  const W=1800,L=54,R=W-L,B=R-L,pages=[];
   const id=String(title||result.first||t('Documento','Document')).replace(/[\u0000-\u001f\u202a-\u202e\u2066-\u2069]+/g,' ').trim().slice(0,500);
+  const image=await imageSVG(publicWheel(result,lang),1800,1800);
   let ctx;
-  function font(n,heavy=false){ctx.font=(heavy?'bold ':'')+n+'px Arial, sans-serif'}
-  function txt(str,x,y,n,color=ink,heavy=false,align='left',width=R-L){
-    font(n,heavy);ctx.textAlign=align;ctx.fillStyle=color;ctx.fillText(str,x,y,width);
+  function rect(x,y,w,h,c){ctx.fillStyle=c;ctx.fillRect(x,y,w,h)}
+  function text(str,x,y,size,color=ink,bold=false,right=false,w=B){
+    ctx.font=(bold?'bold ':'')+size+'px Arial, sans-serif';
+    ctx.textAlign=right?'right':'left';ctx.fillStyle=color;ctx.fillText(str,x,y,w);
   }
   function lines(str,x,y,width,size,dy,max,color=ink,bold=false){
-    font(size,bold);
-    const chars=Array.from(String(str).trim());let pos=0;
+    ctx.font=(bold?'bold ':'')+size+'px Arial, sans-serif';
+    const chars=Array.from(String(str).replace(/\s+/g,' ').trim());let pos=0;
     for(let j=0;j<max&&pos<chars.length;j++){
       const end=j===max-1;
       let k=pos,word=pos,s='';
@@ -3453,84 +3473,89 @@ function amrReport(result,title,wheel,advice,lang,kind){
       }
       if(k<chars.length&&word>pos)k=word;
       k=Math.max(k,pos+1);
-      txt(chars.slice(pos,k).join('').trimEnd()+(end&&k<chars.length?'…':''),x,y,size,color,bold);
+      text(chars.slice(pos,k).join('').trimEnd()+(end&&k<chars.length?'…':''),x,y,size,color,bold,false,width);
       y+=dy;pos=k;while(pos<chars.length&&/\s/.test(chars[pos]))pos++;
     }
     return y;
   }
-  function rect(x,y,w,h,c){ctx.fillStyle=c;ctx.fillRect(x,y,w,h)}
-  function start(page){
-    const c=document.createElement('canvas');c.width=W;c.height=H;canvases.push(c);ctx=c.getContext('2d');
-    rect(0,0,W,H,'#ffffff');rect(L,22,52,6,teal);
-    txt('PALIMPSESTO DIGITAL LAB',L,67,25,teal,true);
-    txt(t('M-HBIM    /    TRIAGEM DOCUMENTAL','M-HBIM    /    DOCUMENT SCREENING'),R,67,24,quiet,true,'right');
-    rect(L,88,R-L,2,rule);rect(L,1881,R-L,2,rule);
-    txt(t('Diagrama M-HBIM de Nina Monticelli','M-HBIM diagram by Nina Monticelli'),L,1925,24,quiet,true);
-    txt(t('Análise automática do texto','Automated text screening'),R-150,1925,24,quiet,false,'right');
-    txt(jpg?'01':'0'+page+' / 03',R,1925,24,teal,true,'right');
+  function start(){
+    const c=document.createElement('canvas');c.width=W;c.height=2350;
+    ctx=c.getContext('2d');rect(0,0,W,c.height,'#fff');
   }
-  function marker(status,x,y){
-    ctx.save();ctx.beginPath();ctx.arc(x,y,status==='mention'?10:14,0,2*Math.PI);
-    ctx.fillStyle={supported:'#ef6f26',partial:'#fff0cd',mention:'#27bdc4',missing:'#c7d2d8'}[status];ctx.fill();
-    ctx.strokeStyle=hue[status];ctx.lineWidth=2.5;
-    if(status==='partial')ctx.setLineDash([4,4]);
-    ctx.stroke();ctx.restore();
+  async function finish(n,end){
+    let base=ctx.canvas;
+    if(end){
+      const crop=document.createElement('canvas');crop.width=W;crop.height=end;
+      crop.getContext('2d').drawImage(base,0,0);base=crop;
+    }
+    const label=t('M-HBIM · análise documental','M-HBIM · document screening')+(jpg?'':'   /   0'+n+' of 03');
+    pages.push(await window.PalimpsestoBrand.canvas(base,pt?label.replace(' of ',' de '):label));
   }
-  start(1);
-  const after=lines(id,L,150,R-L,43,50,2,ink,true);
+  function badge(r,x,y){
+    const bg=r.level==='NI'?'#e1ebef':colors[r.level];
+    rect(x,y,82,45,bg);
+    text(r.level,x+19,y+33,28,['M4','M5'].includes(r.level)?'#fff':ink,true);
+  }
+  start();
+  text(t('M-HBIM · perfil da pesquisa','M-HBIM · research profile'),L,59,44,ink,true);
+  text(t('Análise automática do texto · Perfil preliminar','Automated text screening · Preliminary profile'),L,106,30,quiet);
+  const panelY=138,side=jpg?1560:1200;
+  rect(L,panelY,B,jpg?1820:1440,pale);
+  const titleEnd=lines(id,L+30,193,B-60,37,45,2,ink,true);
   const meta=[];
   if(result.pages)meta.push(result.pages+t(' pág.',' pp.'));
-  meta.push(result.paragraphs+t(' parágrafos lidos',' paragraphs read'),t('8 funções, 40 critérios','8 functions, 40 criteria'));
+  meta.push(result.paragraphs+t(' parágrafos lidos',' paragraphs read'),t('8 funções · 40 critérios','8 functions · 40 criteria'));
   if(result.blank)meta.push(result.blank+t(' pág. sem texto',' pages without text'));
-  txt(meta.join('    /    '),L,after,26,quiet);
-  const y=after+28;
-  ctx.drawImage(wheel,L,y,826,826);
-  const X=892;
-  txt(t('Leitura do perfil','Reading the profile'),X,y+73,33,ink,true);
-  const legend=[
-    ['supported',t('Laranja. Nível provisório sugerido pelo texto.','Orange. Provisional level suggested by the text.')],
-    ['partial',t('Creme pontilhado. Indícios parciais, sem atribuição de nível.','Dotted cream. Partial signals do not establish a level.')],
-    ['mention',t('Ponto turquesa. A função é mencionada no texto.','Aqua dot. The text mentions the function.')],
-    ['missing',t('Cinza. NI indica evidência insuficiente para atribuir um nível.','Grey. NI means insufficient evidence to assign a level.')]
-  ];
-  legend.forEach(([s,v],i)=>{marker(s,X+15,y+133+122*i);lines(v,X+49,y+142+122*i,R-X-49,26,33,3,quiet)});
-  rect(X,y+614,R-X,2,rule);
-  lines(t('A triagem considera apenas o texto extraído. Confira as figuras e os anexos antes de interpretar lacunas.','Screening considers extracted text only. Check figures and appendices before interpreting gaps.'),X,y+664,R-X,27,35,5,ink,true);
-  rect(L,1127,R-L,65,ink);
-  const cols=[L+20,132,758,1040,R-20];
-  t(['ID','Função','Sinal no texto','Nível','Trechos'],['ID','Function','Text signal','Level','Passages']).forEach((s,i)=>txt(s,cols[i],1169,26,'#ffffff',true,i===4?'right':'left'));
-  rows.forEach((r,i)=>{
-    const top=1192+i*72, b=top+46;
-    if(i%2===0)rect(L,top,R-L,72,pale);
-    txt(r.code,cols[0],b,27,teal,true);txt(names[i],cols[1],b,27,ink,false,'left',592);
-    marker(r.status,cols[2]+13,b-9);txt(labels[r.status],cols[2]+43,b,25,hue[r.status],true);
-    txt(r.level,cols[3],b,27,ink,true);txt(String(r.n),cols[4],b,27,quiet,false,'right');
-  });
-  lines(t('Cada função é examinada separadamente. Um trecho pode aparecer em mais de uma função. A ausência de um sinal não comprova que o trabalho deixou de ser feito.','Each function is assessed separately. A passage can appear in several functions. A missing signal does not establish that an activity was omitted.'),L,1817,R-L,24,30,2,quiet);
-  if(jpg)return canvases[0];
-  for(let page=2;page<=3;page++){
-    start(page);
-    txt(t('Trechos e questões para revisão','Passages and questions for review'),L,151,43,ink,true);
-    lines(id,L,200,R-L,25,31,1,quiet);
-    const from=(page-2)*4;
-    rows.slice(from,from+4).forEach((r,k)=>{
-      const top=236+k*408, c=r.focus, e=c.evidence;
-      const [criterion,guide]=advice[c.id][pt?'pt':'en'];
-      rect(L,top,R-L,2,rule);
-      txt(r.code,L,top+51,31,teal,true);txt(names[from+k],L+80,top+51,31,ink,true,'left',790);
-      txt(labels[r.status]+'   /   '+r.level,R,top+50,26,hue[r.status],true,'right');
-      const locator=e?[(e.page?'p. '+e.page:''),'¶ '+e.n].filter(Boolean).join('    /    '):t('Sem localização','No locator');
-      txt(locator,L,top+99,25,quiet,true);
-      const caution={background:t('Possível referência a outro estudo','Possible background reference'),negative:t('Confira a formulação negativa','Check the negative wording'),plan:t('Possível proposta de ação','Possible proposed action')};
-      if(caution[c.reason])txt(caution[c.reason],R,top+99,25,quiet,false,'right');
-      if(e)lines(e.text,L,top+142,R-L,28,35,4,ink);
-      else lines(t('Nenhum trecho foi localizado para esta função. Verifique se ela faz parte do escopo do trabalho e se há evidência em figuras ou anexos.','No passage was located for this function. Check whether it falls within the scope of the study and whether figures or appendices provide evidence.'),L,top+142,R-L,28,35,3,quiet);
-      rect(L,top+271,6,115,teal);
-      txt(t('Conferir ','Check ')+c.id.replace('_','/')+'    /    '+criterion,L+24,top+297,27,teal,true);
-      lines(guide,L+24,top+338,R-L-24,27,33,2,ink);
-    });
+  text(meta.join('  ·  '),L+30,titleEnd,27,quiet);
+  const chartY=titleEnd+26,baseY=chartY+side+30;
+  rect(L,baseY,B,Math.max(0,(jpg?1958:1578)-baseY),'#fff');
+  ctx.drawImage(image,(W-side)/2,chartY,side,side);
+  const note=t('Um trecho pode se referir a várias funções. NI indica evidência insuficiente no texto. Confira também as figuras e os anexos.',
+               'One passage may relate to several functions. NI indicates insufficient evidence in the text. Check figures and appendices too.');
+  if(jpg){
+    const end=lines(note,L,baseY+49,B,30,40,2,quiet);
+    await finish(1,end+6);return pages[0];
   }
-  return pdfCanvases(canvases);
+  const tableY=baseY+26,cols=[L+22,L+130,L+928,L+1302,R-22];
+  rect(L,tableY,B,67,ink);
+  t(['ID','Função','Sinal no texto','Nível','Trechos'],['ID','Function','Text signal','Level','Passages']).forEach((v,i)=>text(v,cols[i],tableY+44,29,'#fff',true,i===4));
+  rows.forEach((r,i)=>{
+    const y=tableY+67+i*73;
+    if(i%2===0)rect(L,y,B,73,pale);
+    text(r.code,cols[0],y+48,31,teal,true);
+    text(names[i],cols[1],y+48,31,ink,false,false,768);
+    text(labels[r.status],cols[2],y+48,30,quiet);
+    badge(r,cols[3]-4,y+14);
+    text(String(r.n),cols[4],y+48,31,quiet,false,true);
+  });
+  lines(note,L,tableY+703,B,29,36,2,quiet);
+  await finish(1);
+  for(let page=2;page<=3;page++){
+    start();
+    const from=(page-2)*4;
+    text(t('Evidências e questões para revisão','Evidence and questions for review'),L,60,44,ink,true);
+    text('F'+(from+1)+' – F'+(from+4),R,60,33,teal,true,true);
+    lines(id,L,106,B,28,34,1,quiet);
+    rows.slice(from,from+4).forEach((r,k)=>{
+      const y=150+k*547,c=r.focus,e=c.evidence;
+      const [criterion,question]=advice[c.id][lang];
+      rect(L,y,B,86,pale);
+      text(r.code,L+24,y+55,36,teal,true);text(names[from+k],L+128,y+55,36,ink,true,false,1010);
+      text(labels[r.status],R-136,y+55,29,quiet,true,true,361);
+      badge(r,R-105,y+21);
+      const locator=e?[(e.page?'p. '+e.page:''),'¶ '+e.n].filter(Boolean).join('   ·   '):t('Sem localização','No locator');
+      text(locator,L+20,y+137,28,teal,true);
+      const caution={background:t('Possível referência a outro estudo','Possible background reference'),negative:t('Confira a formulação negativa','Check the negative wording'),plan:t('Possível proposta de ação','Possible proposed action')};
+      if(caution[c.reason])text(caution[c.reason],R-20,y+137,27,quiet,false,true);
+      const quote=e?e.text:t('Nenhum trecho foi localizado para esta função. Verifique se ela faz parte do escopo do trabalho e se há evidência em figuras ou anexos.','No passage was located for this function. Check whether it falls within the scope of the study and whether figures or appendices provide evidence.');
+      lines(quote,L+20,y+191,B-40,32,40,4,ink);
+      rect(L+20,y+345,6,154,line);
+      text(t('Conferir ','Check ')+c.id.replace('_',' / ')+'   ·   '+criterion,L+48,y+373,30,teal,true);
+      lines(question,L+48,y+421,B-68,31,38,3,quiet);
+    });
+    await finish(page);
+  }
+  return pdfCanvases(pages);
 }
 
 const el=id=>q('#am-'+id), t=(a,b)=>lang==='pt'?a:b;
@@ -3709,7 +3734,7 @@ for(const kind of ['pdf','jpg'])el(kind).onclick=async()=>{
  if(!result)return;
  const b=el(kind);b.disabled=true;
  try{
-  const out=amrReport(result,titleText,el('wheel'),advice,lang,kind),name='Palimpsesto_M-HBIM';
+  const out=await amrReport(result,titleText,advice,lang,kind),name='Palimpsesto_M-HBIM';
   if(kind==='pdf')palimpsestoVisuals.save(name+'.pdf',out);
   else await palimpsestoVisuals.jpg(name,out)
  }catch{el('status').textContent=t('Falha ao gerar o arquivo. Tente novamente em um navegador atualizado.','Could not generate file. Try again in an up-to-date browser.')}
